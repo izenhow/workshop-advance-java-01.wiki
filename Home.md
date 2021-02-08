@@ -1,5 +1,5 @@
 # Workshop 01
-## Class = [Circular Buffer](https://en.wikipedia.org/wiki/Circular_buffer)
+## Class = [CircularBuffer](https://en.wikipedia.org/wiki/Circular_buffer)
 ## Methods ? Function ?
 
 * User view
